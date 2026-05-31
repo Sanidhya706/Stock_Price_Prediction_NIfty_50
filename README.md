@@ -1,7 +1,5 @@
 # Stock Price Prediction – Nifty 50
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1wAmcDYRu920hfQGMqO--DcHinE9KVC5J?usp=sharing)
-
 This project focuses on predicting stock prices of the **Nifty 50 Index** using machine learning and deep learning models.  
 It demonstrates data preprocessing, feature engineering, model training, and evaluation to forecast future stock trends.  
 
